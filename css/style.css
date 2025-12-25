@@ -1,0 +1,219 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 80px 60px 40px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  line-height: 1.3;
+  max-width: 600px;
+}
+
+.video-btn {
+  margin-top: 30px;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 30px;
+  background: #8e8cd8;
+  color: #fff;
+  cursor: pointer;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-top: 80px;
+}
+
+.card {
+  background: #8e8cd8;
+  padding: 25px;
+  width: 240px;
+  border-radius: 6px;
+}
+
+.advantages {
+  display: flex;
+  gap: 30px;
+  padding: 80px 60px;
+}
+
+.adv-card {
+  position: relative;
+  max-width: 360px;
+  height: 460px;
+}
+
+.adv-card img {
+  width: 100%;
+  height: 100%;
+}
+
+.adv-text {
+  position: absolute;
+  bottom: 40px;
+  left: 30px;
+  font-size: 22px;
+}
+.about {
+  display: flex;
+}
+
+.about-img,
+.about-content {
+  width: 50%;
+}
+
+.about-content {
+  background: #f6ede3;
+  color: #333;
+  padding: 80px 70px;
+}
+
+.trainers,
+.prices,
+.services {
+  padding: 60px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 36px;
+  opacity: 0.8;
+}
+
+.nav-buttons button {
+  background: #8f8ac9;
+  border: none;
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.trainers-list {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+}
+
+.trainer-card {
+  min-width: 260px;
+}
+
+.trainer-card img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border: 1px solid #fff;
+}
+
+.price-item {
+  background: #8f8ac9;
+  padding: 25px 30px;
+  font-size: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.services-slider {
+  border: 1px solid #fff;
+  padding: 20px;
+}
+
+.service-card {
+  position: relative;
+}
+
+.service-card img {
+  width: 100%;
+  height: 420px;
+}
+
+.service-card span {
+  position: absolute;
+  left: 30px;
+  bottom: 30px;
+  font-size: 26px;
+}
+.site-footer {
+  background-color: #f5ece4;
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+  color: #555;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.footer-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.footer-nav a:hover {
+  color: #7b61ff;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+}
